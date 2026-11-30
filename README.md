@@ -2,7 +2,7 @@
 
 A Java implementation of the [ProperTee](https://github.com/flatide/ProperTee) language using ANTLR4 for parsing and a **Stepper interface pattern for cooperative multithreading** with round-robin scheduling.
 
-For language specification, syntax reference, and built-in functions, see the [ProperTee Language Home](https://github.com/flatide/ProperTee). For detailed runtime semantics (types, scoping, operators, threading), see [LANGUAGE.md](LANGUAGE.md). See the [Changelog](LANGUAGE.md#changelog) for what's new.
+For the language specification, syntax reference, and built-in functions, see the [ProperTee Language Home](https://github.com/flatide/ProperTee); this repository keeps no copy of the specification. This runtime implements spec v0.13.0 — [`LANGUAGE.md` as of v0.13.0](https://github.com/flatide/ProperTee/blob/2410732b37dd7838cb88792117d17131e101f04b/LANGUAGE.md) — and the [current specification](https://github.com/flatide/ProperTee/blob/main/LANGUAGE.md) also describes later versions, which it does not implement. [`docs/runtime-notes.md`](docs/runtime-notes.md) says how this runtime carries out the spec and where it falls short of it. See the [Changelog](CHANGELOG.md) for what's new.
 
 **Runtime compatibility:** Java 7+ (no lambdas, no streams, no Java 8 APIs)
 

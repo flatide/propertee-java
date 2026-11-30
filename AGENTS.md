@@ -5,7 +5,7 @@
 - Grammar source is `grammar/ProperTee.g4`; generated ANTLR files are written to `build/generated-src/antlr/main` during build (package `com.flatide.propertee.parser`).
 - Unit/integration harness code is in `propertee-core/src/test/java/com/flatide/propertee/tests`.
 - Script-based regression fixtures are in `propertee-core/src/test/resources/tests` as `.tee` + matching `.expected` file pairs.
-- Supporting docs and runnable examples: `README.md`, `LANGUAGE.md`, `GUIDE.md`, `sample/`, and `demo/`.
+- Supporting docs and runnable examples: `README.md`, `GUIDE.md`, `CHANGELOG.md`, `docs/runtime-notes.md`, `sample/`, and `demo/`. The language spec is `LANGUAGE.md` in the ProperTee repository; this repository keeps no copy of it.
 
 ## Build, Test, and Development Commands
 - `./gradlew clean build`: full compile, ANTLR generation, and tests.
